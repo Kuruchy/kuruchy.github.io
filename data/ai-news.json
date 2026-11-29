@@ -1,37 +1,37 @@
 [
   {
-    "title": "Farewell",
-    "link": "https://github.com/p-e-w/heretic/issues/601",
-    "hn_link": "https://news.ycombinator.com/item?id=50676672",
-    "score": 702,
-    "comments": 297
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "hn_link": "https://news.ycombinator.com/item?id=50686688",
+    "score": 399,
+    "comments": 194
   },
   {
-    "title": "Audible removes download option for purchased audiobooks",
-    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "hn_link": "https://news.ycombinator.com/item?id=50676723",
-    "score": 360,
-    "comments": 155
+    "title": "Your family should have a shared two-factor authentication code",
+    "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+    "hn_link": "https://news.ycombinator.com/item?id=50687538",
+    "score": 127,
+    "comments": 44
   },
   {
-    "title": "If AI takes every job who will buy things?",
-    "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-    "hn_link": "https://news.ycombinator.com/item?id=50679023",
-    "score": 26,
-    "comments": 40
+    "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+    "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "hn_link": "https://news.ycombinator.com/item?id=50688934",
+    "score": 31,
+    "comments": 16
   },
   {
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "hn_link": "https://news.ycombinator.com/item?id=50676390",
-    "score": 414,
-    "comments": 145
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "link": "https://github.com/abedegno/borland-reborn",
+    "hn_link": "https://news.ycombinator.com/item?id=50687448",
+    "score": 101,
+    "comments": 30
   },
   {
-    "title": "Physics Breakthrough Simulator",
-    "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-    "hn_link": "https://news.ycombinator.com/item?id=50678273",
-    "score": 62,
-    "comments": 10
+    "title": "Google account banned due to Gemini usage",
+    "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "hn_link": "https://news.ycombinator.com/item?id=50687973",
+    "score": 369,
+    "comments": 224
   }
 ]
