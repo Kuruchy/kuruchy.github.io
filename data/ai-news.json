@@ -1,37 +1,37 @@
 [
   {
-    "title": "Cryptanalytic result from Anthropic: paper title leaked",
-    "link": "https://twitter.com/justalexoki/status/2127397764250456277",
-    "hn_link": "https://news.ycombinator.com/item?id=50701252",
-    "score": 310,
-    "comments": 433
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "link": "https://www.aboutamazon.com/amazon-ergo",
+    "hn_link": "https://news.ycombinator.com/item?id=50718402",
+    "score": 1214,
+    "comments": 499
   },
   {
-    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "link": "https://github.com/QuixiAI/nvdriver",
-    "hn_link": "https://news.ycombinator.com/item?id=50698903",
-    "score": 679,
-    "comments": 365
+    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+    "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+    "hn_link": "https://news.ycombinator.com/item?id=50723511",
+    "score": 155,
+    "comments": 106
   },
   {
-    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-    "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-    "hn_link": "https://news.ycombinator.com/item?id=50703563",
-    "score": 119,
-    "comments": 82
+    "title": "Repository Is Maintained by the New Official Heretic Community",
+    "link": "https://github.com/Vinay-Umrethe/heretic",
+    "hn_link": "https://news.ycombinator.com/item?id=50724245",
+    "score": 79,
+    "comments": 11
   },
   {
-    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
-    "link": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
-    "hn_link": "https://news.ycombinator.com/item?id=50704996",
-    "score": 49,
-    "comments": 13
+    "title": "OpenMono: The open-source mono font",
+    "link": "https://openmono.com/",
+    "hn_link": "https://news.ycombinator.com/item?id=50724381",
+    "score": 59,
+    "comments": 18
   },
   {
-    "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-    "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-    "hn_link": "https://news.ycombinator.com/item?id=50704184",
-    "score": 65,
-    "comments": 26
+    "title": "Advent of Code 2026",
+    "link": "https://adventofcode.com/",
+    "hn_link": "https://news.ycombinator.com/item?id=50698717",
+    "score": 451,
+    "comments": 540
   }
 ]
