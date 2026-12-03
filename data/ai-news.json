@@ -1,37 +1,37 @@
 [
   {
-    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-    "link": "https://www.aboutamazon.com/amazon-ergo",
-    "hn_link": "https://news.ycombinator.com/item?id=50718402",
-    "score": 1214,
-    "comments": 499
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "hn_link": "https://news.ycombinator.com/item?id=50730738",
+    "score": 2268,
+    "comments": 1107
   },
   {
-    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-    "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-    "hn_link": "https://news.ycombinator.com/item?id=50723511",
-    "score": 155,
-    "comments": 106
+    "title": "Anatomy of an AI Kill Chain",
+    "link": "https://ai-killchain.airwars.org",
+    "hn_link": "https://news.ycombinator.com/item?id=50742477",
+    "score": 53,
+    "comments": 17
   },
   {
-    "title": "Repository Is Maintained by the New Official Heretic Community",
-    "link": "https://github.com/Vinay-Umrethe/heretic",
-    "hn_link": "https://news.ycombinator.com/item?id=50724245",
-    "score": 79,
-    "comments": 11
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "hn_link": "https://news.ycombinator.com/item?id=50736464",
+    "score": 796,
+    "comments": 175
   },
   {
-    "title": "OpenMono: The open-source mono font",
-    "link": "https://openmono.com/",
-    "hn_link": "https://news.ycombinator.com/item?id=50724381",
-    "score": 59,
-    "comments": 18
+    "title": "What to Make of the NSA Advisory",
+    "link": "https://words.filippo.io/nsa-advisory/",
+    "hn_link": "https://news.ycombinator.com/item?id=50734452",
+    "score": 900,
+    "comments": 259
   },
   {
-    "title": "Advent of Code 2026",
-    "link": "https://adventofcode.com/",
-    "hn_link": "https://news.ycombinator.com/item?id=50698717",
-    "score": 451,
-    "comments": 540
+    "title": "Agent harnesses need their eBPF",
+    "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "hn_link": "https://news.ycombinator.com/item?id=50740535",
+    "score": 157,
+    "comments": 37
   }
 ]
