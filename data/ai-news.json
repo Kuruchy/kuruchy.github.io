@@ -1,37 +1,37 @@
 [
   {
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "link": "https://an.dywa.ng/ecc.html",
-    "hn_link": "https://news.ycombinator.com/item?id=50762585",
-    "score": 65,
-    "comments": 32
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "hn_link": "https://news.ycombinator.com/item?id=50772977",
+    "score": 227,
+    "comments": 107
   },
   {
-    "title": "HN Jobs Trends",
-    "link": "https://hnjobs.mathieularose.com/",
-    "hn_link": "https://news.ycombinator.com/item?id=50762554",
+    "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+    "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+    "hn_link": "https://news.ycombinator.com/item?id=50774635",
     "score": 33,
-    "comments": 10
+    "comments": 2
   },
   {
-    "title": "Wax: A User-Friendly Syntax for WebAssembly",
-    "link": "https://tarides.com/blog/2026-11-26-wax/",
-    "hn_link": "https://news.ycombinator.com/item?id=50761885",
-    "score": 50,
-    "comments": 10
+    "title": "California to require businesses to provide customers with human support",
+    "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "hn_link": "https://news.ycombinator.com/item?id=50771319",
+    "score": 447,
+    "comments": 269
   },
   {
-    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-    "link": "https://cleanyour.tv",
-    "hn_link": "https://news.ycombinator.com/item?id=50762368",
-    "score": 32,
-    "comments": 10
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "hn_link": "https://news.ycombinator.com/item?id=50773964",
+    "score": 59,
+    "comments": 3
   },
   {
-    "title": "Got PQC?",
-    "link": "https://www.gotpqc.com",
-    "hn_link": "https://news.ycombinator.com/item?id=50759568",
-    "score": 182,
-    "comments": 96
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "hn_link": "https://news.ycombinator.com/item?id=50770970",
+    "score": 561,
+    "comments": 255
   }
 ]
