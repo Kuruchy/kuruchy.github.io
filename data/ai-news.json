@@ -1,37 +1,37 @@
 [
   {
-    "title": "Thank You HN: Six Years of Mathematics",
-    "link": "https://news.ycombinator.com/item?id=50798828",
-    "hn_link": "https://news.ycombinator.com/item?id=50798828",
-    "score": 342,
-    "comments": 50
+    "title": "Nano Banana 3",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "hn_link": "https://news.ycombinator.com/item?id=50810966",
+    "score": 521,
+    "comments": 262
   },
   {
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "hn_link": "https://news.ycombinator.com/item?id=50800677",
-    "score": 44,
-    "comments": 1
+    "title": "Security Update Regarding HashiCorp CI Systems",
+    "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "hn_link": "https://news.ycombinator.com/item?id=50807594",
+    "score": 704,
+    "comments": 300
   },
   {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "link": "https://cohere.com/blog/transcribe-2",
-    "hn_link": "https://news.ycombinator.com/item?id=50799662",
-    "score": 96,
-    "comments": 32
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "hn_link": "https://news.ycombinator.com/item?id=50809071",
+    "score": 430,
+    "comments": 311
   },
   {
-    "title": "They are vibecoding in the field",
-    "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-    "hn_link": "https://news.ycombinator.com/item?id=50797510",
-    "score": 296,
-    "comments": 181
+    "title": "State of AI 2026 by OpenRouter",
+    "link": "https://openrouter.ai/state-of-ai/2026",
+    "hn_link": "https://news.ycombinator.com/item?id=50810899",
+    "score": 140,
+    "comments": 49
   },
   {
-    "title": "Disruption with GitHub Actions",
-    "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-    "hn_link": "https://news.ycombinator.com/item?id=50799396",
-    "score": 67,
-    "comments": 26
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "hn_link": "https://news.ycombinator.com/item?id=50811663",
+    "score": 76,
+    "comments": 45
   }
 ]
