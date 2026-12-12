@@ -1,37 +1,37 @@
 [
   {
-    "title": "GitLab pushes a prompt injection to every instance",
-    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "hn_link": "https://news.ycombinator.com/item?id=50843712",
-    "score": 377,
-    "comments": 222
+    "title": "GPT-6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "hn_link": "https://news.ycombinator.com/item?id=50857431",
+    "score": 1082,
+    "comments": 609
   },
   {
-    "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-    "link": "https://thanosapollo.org/posts/romacs-intro/",
-    "hn_link": "https://news.ycombinator.com/item?id=50823234",
-    "score": 93,
-    "comments": 43
+    "title": "Cosmopolitan v5.0",
+    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "hn_link": "https://news.ycombinator.com/item?id=50860580",
+    "score": 84,
+    "comments": 18
   },
   {
-    "title": "Bring back netbooks please",
-    "link": "https://jetgirl.art/bring-back-netbooks-please/",
-    "hn_link": "https://news.ycombinator.com/item?id=50844197",
-    "score": 166,
-    "comments": 193
+    "title": "Portable Markdown – A PDF Alternative",
+    "link": "https://portablemarkdown.com",
+    "hn_link": "https://news.ycombinator.com/item?id=50859578",
+    "score": 183,
+    "comments": 90
   },
   {
-    "title": "Gemini Transcribe 1",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "hn_link": "https://news.ycombinator.com/item?id=50841026",
-    "score": 408,
-    "comments": 230
+    "title": "Show HN: I built a retro game console for my kids",
+    "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "hn_link": "https://news.ycombinator.com/item?id=50838363",
+    "score": 76,
+    "comments": 15
   },
   {
-    "title": "Attention really is all you need",
-    "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "hn_link": "https://news.ycombinator.com/item?id=50843521",
-    "score": 315,
-    "comments": 127
+    "title": "Detecting unreported random number generation in scientific papers",
+    "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "hn_link": "https://news.ycombinator.com/item?id=50859662",
+    "score": 90,
+    "comments": 7
   }
 ]
