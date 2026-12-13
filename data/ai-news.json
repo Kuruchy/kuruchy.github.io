@@ -1,37 +1,37 @@
 [
   {
-    "title": "I found re-used images in Alzheimer's papers",
-    "link": "https://science.caseyhandmer.com/alzheimers/",
-    "hn_link": "https://news.ycombinator.com/item?id=50870018",
-    "score": 182,
-    "comments": 81
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "link": "https://gravitylinux.org/blog/m4-release/",
+    "hn_link": "https://news.ycombinator.com/item?id=50880229",
+    "score": 265,
+    "comments": 122
   },
   {
-    "title": "The abc conjecture [pdf]",
-    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "hn_link": "https://news.ycombinator.com/item?id=50867875",
-    "score": 446,
-    "comments": 437
+    "title": "Ask HN: What are you working on? (December 2026)",
+    "link": "https://news.ycombinator.com/item?id=50880426",
+    "hn_link": "https://news.ycombinator.com/item?id=50880426",
+    "score": 108,
+    "comments": 387
   },
   {
-    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-    "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-    "hn_link": "https://news.ycombinator.com/item?id=50869674",
-    "score": 57,
-    "comments": 0
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "hn_link": "https://news.ycombinator.com/item?id=50881180",
+    "score": 70,
+    "comments": 26
   },
   {
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "link": "https://math.mit.edu/~drew/erh/",
-    "hn_link": "https://news.ycombinator.com/item?id=50870672",
-    "score": 20,
-    "comments": 1
+    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "hn_link": "https://news.ycombinator.com/item?id=50839932",
+    "score": 185,
+    "comments": 97
   },
   {
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "link": "https://github.com/McFredward/TableTop-Beamer",
-    "hn_link": "https://news.ycombinator.com/item?id=50867196",
-    "score": 245,
-    "comments": 52
+    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "hn_link": "https://news.ycombinator.com/item?id=50851402",
+    "score": 40,
+    "comments": 9
   }
 ]
