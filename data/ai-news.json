@@ -1,37 +1,37 @@
 [
   {
-    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "link": "https://gravitylinux.org/blog/m4-release/",
-    "hn_link": "https://news.ycombinator.com/item?id=50880229",
-    "score": 265,
-    "comments": 122
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "hn_link": "https://news.ycombinator.com/item?id=50899404",
+    "score": 300,
+    "comments": 138
   },
   {
-    "title": "Ask HN: What are you working on? (December 2026)",
-    "link": "https://news.ycombinator.com/item?id=50880426",
-    "hn_link": "https://news.ycombinator.com/item?id=50880426",
-    "score": 108,
-    "comments": 387
+    "title": "Skydive",
+    "link": "https://openai.com/index/meet-skydive/",
+    "hn_link": "https://news.ycombinator.com/item?id=50895017",
+    "score": 1201,
+    "comments": 1075
   },
   {
-    "title": "Native macOS on OnePlus Pad 2 Pro",
-    "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-    "hn_link": "https://news.ycombinator.com/item?id=50881180",
-    "score": 70,
-    "comments": 26
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "hn_link": "https://news.ycombinator.com/item?id=50889013",
+    "score": 1978,
+    "comments": 850
   },
   {
-    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-    "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-    "hn_link": "https://news.ycombinator.com/item?id=50839932",
-    "score": 185,
-    "comments": 97
+    "title": "How to get P-384 certificates from Let's Encrypt",
+    "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+    "hn_link": "https://news.ycombinator.com/item?id=50854178",
+    "score": 37,
+    "comments": 11
   },
   {
-    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-    "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-    "hn_link": "https://news.ycombinator.com/item?id=50851402",
-    "score": 40,
-    "comments": 9
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "hn_link": "https://news.ycombinator.com/item?id=50899849",
+    "score": 45,
+    "comments": 11
   }
 ]
