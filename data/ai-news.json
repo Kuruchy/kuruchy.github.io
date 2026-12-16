@@ -1,37 +1,37 @@
 [
   {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "hn_link": "https://news.ycombinator.com/item?id=50899404",
-    "score": 300,
-    "comments": 138
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "hn_link": "https://news.ycombinator.com/item?id=50912948",
+    "score": 265,
+    "comments": 52
   },
   {
-    "title": "Skydive",
-    "link": "https://openai.com/index/meet-skydive/",
-    "hn_link": "https://news.ycombinator.com/item?id=50895017",
-    "score": 1201,
-    "comments": 1075
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "link": "https://github.com/lostfnm/hotd0g",
+    "hn_link": "https://news.ycombinator.com/item?id=50906571",
+    "score": 1864,
+    "comments": 955
   },
   {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "hn_link": "https://news.ycombinator.com/item?id=50889013",
-    "score": 1978,
-    "comments": 850
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "link": "https://www.health100.com/phr_privacy_policy",
+    "hn_link": "https://news.ycombinator.com/item?id=50910525",
+    "score": 343,
+    "comments": 100
   },
   {
-    "title": "How to get P-384 certificates from Let's Encrypt",
-    "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-    "hn_link": "https://news.ycombinator.com/item?id=50854178",
-    "score": 37,
-    "comments": 11
+    "title": "OpenPilot 1.0",
+    "link": "https://blog.comma.ai/openpilot1.0/",
+    "hn_link": "https://news.ycombinator.com/item?id=50909348",
+    "score": 641,
+    "comments": 247
   },
   {
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "hn_link": "https://news.ycombinator.com/item?id=50899849",
-    "score": 45,
-    "comments": 11
+    "title": "Gemini Decision 2",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "hn_link": "https://news.ycombinator.com/item?id=50911482",
+    "score": 246,
+    "comments": 84
   }
 ]
