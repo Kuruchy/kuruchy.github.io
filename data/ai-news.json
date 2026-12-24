@@ -1,37 +1,37 @@
 [
   {
-    "title": "Undocumented Hacker News Features",
-    "link": "https://github.com/minimaxir/hacker-news-undocumented",
-    "hn_link": "https://news.ycombinator.com/item?id=51022690",
-    "score": 246,
-    "comments": 70
+    "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "hn_link": "https://news.ycombinator.com/item?id=51036197",
+    "score": 833,
+    "comments": 414
   },
   {
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "link": "https://github.com/erfanzar/inferrex",
-    "hn_link": "https://news.ycombinator.com/item?id=51022963",
-    "score": 86,
-    "comments": 13
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "hn_link": "https://news.ycombinator.com/item?id=51036170",
+    "score": 506,
+    "comments": 316
   },
   {
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "link": "https://news.ycombinator.com/item?id=51019938",
-    "hn_link": "https://news.ycombinator.com/item?id=51019938",
-    "score": 1054,
-    "comments": 409
+    "title": "Meta Glasses Banned in the Netherlands",
+    "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "hn_link": "https://news.ycombinator.com/item?id=51036267",
+    "score": 436,
+    "comments": 69
   },
   {
-    "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-    "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-    "hn_link": "https://news.ycombinator.com/item?id=51023871",
-    "score": 25,
-    "comments": 23
+    "title": "Loyal Puli 1.5",
+    "link": "https://loyal.ai/puli1.5",
+    "hn_link": "https://news.ycombinator.com/item?id=51037432",
+    "score": 63,
+    "comments": 18
   },
   {
-    "title": "GLM-5.4 Weights Released",
-    "link": "https://huggingface.co/zai-org/GLM-5.4",
-    "hn_link": "https://news.ycombinator.com/item?id=51023701",
-    "score": 85,
-    "comments": 15
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "link": "https://www.fermionresearch.com/research/neutrino-2/",
+    "hn_link": "https://news.ycombinator.com/item?id=51033885",
+    "score": 545,
+    "comments": 263
   }
 ]
