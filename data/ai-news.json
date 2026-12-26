@@ -1,37 +1,37 @@
 [
   {
-    "title": "The Grug Brained Developer",
-    "link": "https://grugbrain.dev/",
-    "hn_link": "https://news.ycombinator.com/item?id=51049398",
-    "score": 234,
-    "comments": 65
+    "title": "Simpler, Faster, Alternative to Nix",
+    "link": "https://namios.dev/#",
+    "hn_link": "https://news.ycombinator.com/item?id=51060641",
+    "score": 96,
+    "comments": 44
   },
   {
-    "title": "Found a backdoor on my NixOS laptop",
-    "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "hn_link": "https://news.ycombinator.com/item?id=51050196",
-    "score": 54,
-    "comments": 2
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "hn_link": "https://news.ycombinator.com/item?id=51059526",
+    "score": 129,
+    "comments": 29
   },
   {
-    "title": "Ruby 4.1.0 Released",
-    "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "hn_link": "https://news.ycombinator.com/item?id=51049178",
-    "score": 117,
-    "comments": 21
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "hn_link": "https://news.ycombinator.com/item?id=51060623",
+    "score": 94,
+    "comments": 43
   },
   {
-    "title": "KFC Japan breach exposes up to 17.45M app accounts",
-    "link": "https://japan.kfc.co.jp/news_release/8208",
-    "hn_link": "https://news.ycombinator.com/item?id=51048325",
-    "score": 111,
-    "comments": 47
+    "title": "Freenet 1.0",
+    "link": "https://freenet.org/about/news/freenet-1-0/",
+    "hn_link": "https://news.ycombinator.com/item?id=51052051",
+    "score": 1277,
+    "comments": 457
   },
   {
-    "title": "Opus disagreed with my decisions changed my project and lied about it",
-    "link": "https://twitter.com/ky__zo/status/2136193907243286847",
-    "hn_link": "https://news.ycombinator.com/item?id=51048937",
-    "score": 362,
-    "comments": 119
+    "title": "Ask HN: Why are phone networks not compromised yet?",
+    "link": "https://news.ycombinator.com/item?id=51061126",
+    "hn_link": "https://news.ycombinator.com/item?id=51061126",
+    "score": 18,
+    "comments": 13
   }
 ]
