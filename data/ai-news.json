@@ -1,37 +1,37 @@
 [
   {
-    "title": "Claymation with Three.js",
-    "link": "https://github.com/fournarin/claymation",
-    "hn_link": "https://news.ycombinator.com/item?id=51090336",
-    "score": 234,
-    "comments": 55
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "hn_link": "https://news.ycombinator.com/item?id=51104011",
+    "score": 544,
+    "comments": 298
   },
   {
-    "title": "Major breach of Ansible's official registry",
-    "link": "https://lava.security/blog/ansible-galaxy-compromise",
-    "hn_link": "https://news.ycombinator.com/item?id=51090466",
-    "score": 100,
-    "comments": 23
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "hn_link": "https://news.ycombinator.com/item?id=51102198",
+    "score": 436,
+    "comments": 234
   },
   {
-    "title": "OpenSSH 10.7",
-    "link": "https://www.openssh.org/releasenotes.html",
-    "hn_link": "https://news.ycombinator.com/item?id=51087429",
-    "score": 379,
-    "comments": 92
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "link": "https://github.com/simeronAI/marlin",
+    "hn_link": "https://news.ycombinator.com/item?id=51105330",
+    "score": 27,
+    "comments": 3
   },
   {
-    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-    "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-    "hn_link": "https://news.ycombinator.com/item?id=51086990",
-    "score": 191,
-    "comments": 25
+    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "link": "https://github.com/constantterm/gln/tree/main",
+    "hn_link": "https://news.ycombinator.com/item?id=51103319",
+    "score": 133,
+    "comments": 15
   },
   {
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "hn_link": "https://news.ycombinator.com/item?id=51086611",
-    "score": 1200,
-    "comments": 390
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "link": "https://kantiai.com/",
+    "hn_link": "https://news.ycombinator.com/item?id=51104266",
+    "score": 75,
+    "comments": 31
   }
 ]
