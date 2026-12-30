@@ -1,37 +1,37 @@
 [
   {
-    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "hn_link": "https://news.ycombinator.com/item?id=51104011",
-    "score": 544,
-    "comments": 298
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "link": "https://news.ycombinator.com/item?id=51090202",
+    "hn_link": "https://news.ycombinator.com/item?id=51090202",
+    "score": 769,
+    "comments": 512
   },
   {
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "hn_link": "https://news.ycombinator.com/item?id=51102198",
-    "score": 436,
-    "comments": 234
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "hn_link": "https://news.ycombinator.com/item?id=51117176",
+    "score": 228,
+    "comments": 132
   },
   {
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "link": "https://github.com/simeronAI/marlin",
-    "hn_link": "https://news.ycombinator.com/item?id=51105330",
-    "score": 27,
-    "comments": 3
+    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "hn_link": "https://news.ycombinator.com/item?id=51118740",
+    "score": 60,
+    "comments": 21
   },
   {
-    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-    "link": "https://github.com/constantterm/gln/tree/main",
-    "hn_link": "https://news.ycombinator.com/item?id=51103319",
-    "score": 133,
-    "comments": 15
+    "title": "Debunking the cats vs. snakes response time myth",
+    "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "hn_link": "https://news.ycombinator.com/item?id=51119282",
+    "score": 31,
+    "comments": 22
   },
   {
-    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "link": "https://kantiai.com/",
-    "hn_link": "https://news.ycombinator.com/item?id=51104266",
-    "score": 75,
-    "comments": 31
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "hn_link": "https://news.ycombinator.com/item?id=51109070",
+    "score": 1292,
+    "comments": 579
   }
 ]
