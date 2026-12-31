@@ -1,37 +1,37 @@
 [
   {
-    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-    "link": "https://news.ycombinator.com/item?id=51090202",
-    "hn_link": "https://news.ycombinator.com/item?id=51090202",
-    "score": 769,
-    "comments": 512
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "hn_link": "https://news.ycombinator.com/item?id=51133672",
+    "score": 276,
+    "comments": 104
   },
   {
-    "title": "Show HN: Websites that closed for the holidays for security reasons",
-    "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-    "hn_link": "https://news.ycombinator.com/item?id=51117176",
-    "score": 228,
-    "comments": 132
+    "title": "Claude Sift Beacon Evidence",
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "hn_link": "https://news.ycombinator.com/item?id=51130170",
+    "score": 973,
+    "comments": 368
   },
   {
-    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-    "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-    "hn_link": "https://news.ycombinator.com/item?id=51118740",
-    "score": 60,
-    "comments": 21
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "hn_link": "https://news.ycombinator.com/item?id=51132881",
+    "score": 70,
+    "comments": 34
   },
   {
-    "title": "Debunking the cats vs. snakes response time myth",
-    "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-    "hn_link": "https://news.ycombinator.com/item?id=51119282",
+    "title": "Niri 26.12 Released",
+    "link": "https://lwn.net/Articles/1117144/",
+    "hn_link": "https://news.ycombinator.com/item?id=51133629",
     "score": 31,
-    "comments": 22
+    "comments": 7
   },
   {
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "hn_link": "https://news.ycombinator.com/item?id=51109070",
-    "score": 1292,
-    "comments": 579
+    "title": "Performance Prompts",
+    "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "hn_link": "https://news.ycombinator.com/item?id=51131787",
+    "score": 124,
+    "comments": 24
   }
 ]
